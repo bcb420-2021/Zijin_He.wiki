@@ -4,4 +4,5 @@ Welcome to my BCB420 wiki!
 > 0 Course Set up
 > >0.1 Docker
 
-* Objective 
+**Objective**
+**Estimate duration**
