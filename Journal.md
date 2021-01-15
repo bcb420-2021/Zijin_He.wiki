@@ -52,7 +52,7 @@ Status: Downloaded newer image for risserlin/bcb420-base-image:winter2021
 
 * Docker also shows the container built from BCB420 base image:
 
-![Docker ](https://github.com/bcb420-2021/Zijin_He/blob/main/docker%20ini.png)
+![Docker ](Journal/Images/docker ini.png)
 
 **Reference**
 * Docker for beginners https://docker-curriculum.com/
