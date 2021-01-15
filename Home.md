@@ -1,4 +1,6 @@
 Welcome to my BCB420 wiki!
 
 # Journal
-> Docker
+> 0 Course Set up
+> >0.1 Docker
+> > 
