@@ -7,3 +7,8 @@ Welcome to my BCB420 wiki!
 **Objective**
 
 **Estimate duration**
+
+**Progress**
+
+**Record**
+
