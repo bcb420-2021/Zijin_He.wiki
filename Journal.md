@@ -68,7 +68,7 @@ Status: Downloaded newer image for risserlin/bcb420-base-image:winter2021
 
 * Docker Desktop WSL 2 backend https://docs.docker.com/docker-for-windows/wsl/
 
-## 0.2 R basis
+## 0.2 R Set up
 **Objective**
 
 * Install and set up Rstudio and working directory
