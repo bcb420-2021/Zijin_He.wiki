@@ -1,6 +1,5 @@
-> 0 Course Set up
-> >0.1 Docker
-
+# 0 Course Set up
+## 0.1 Docker
 **Objective**
 * Understand the purpose of using docker.
 * Set up docker for BCB420 using the image provided.
