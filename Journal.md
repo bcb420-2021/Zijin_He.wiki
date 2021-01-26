@@ -71,10 +71,32 @@ Status: Downloaded newer image for risserlin/bcb420-base-image:winter2021
 ## 0.2 R basis
 **Objective**
 
+* Install and set up Rstudio and working directory
+* Review the R project file
+
 **Estimate duration**
-3h
+
+1h
+
 **Progress**
 
+* Create course project in Rstudio and follow the R set uo script.
+
+* Set working directory to the course folder and check
+
+* Locate the .Rprofile file in the RStudio.
+
 **Record**
+1. Set working directory to the course folder and check
+
+```
+> getwd()
+[1] "C:/Users/Eplan/Documents/BCB420/R_Exercise-BasicSetup"
+> list.files()
+[1] "Jaitin_2014-table_S3.csv"    "plasmidData.tsv"            
+[3] "plottingIntro.R"             "R_Exercise-BasicSetup.R"    
+[5] "R_Exercise-BasicSetup.Rproj" "README.md"                  
+[7] "scriptTemplate.R"            "subsettingPractice.R" 
+```
 
 **Reference**
