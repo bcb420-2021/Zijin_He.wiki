@@ -99,14 +99,14 @@ Status: Downloaded newer image for risserlin/bcb420-base-image:winter2021
 [7] "scriptTemplate.R"            "subsettingPractice.R" 
 ```
 
-## 0.3 R basis
+## 0.3 R help
 **Objective**
-* Review the R command and functions
-* 
+* Review the R command and functions for help system
+* Learn to write reproducible example.
 
 **Estimate duration**
 
-1.5h
+1h
 
 **Progress**
 * Explore the R help system.
@@ -123,3 +123,11 @@ Status: Downloaded newer image for risserlin/bcb420-base-image:winter2021
 > apropos("^MED")
 [1] "median"         "median.default" "medpolish" 
 ```
+* A reproducible example makes other people can recreate your result using the code you provided.
+* Provide the package, data and other necessary information for recreating the environment.
+
+
+
+**Reference**
+1. How to write a reproducible example http://adv-r.had.co.nz/Reproducibility.html
+2. https://stackoverflow.com/questions/5963269/how-to-make-a-great-r-reproducible-example
