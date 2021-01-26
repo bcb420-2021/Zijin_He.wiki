@@ -59,3 +59,5 @@ Status: Downloaded newer image for risserlin/bcb420-base-image:winter2021
 * Slides from BCB420-Computational Systems Biology Docker by Ruth Isserlin 
 
 * Docker Desktop WSL 2 backend https://docs.docker.com/docker-for-windows/wsl/
+
+## 0.2
