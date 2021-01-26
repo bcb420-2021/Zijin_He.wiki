@@ -1,5 +1,5 @@
 ## Table of content
-- [Course Set up](#_0_Course_Set_up)
+- [Course Set up](#0-course-set-up)
   * [Docker](#0.1-Docker)
   * [R basis](##_0.2_R_basis)
 
