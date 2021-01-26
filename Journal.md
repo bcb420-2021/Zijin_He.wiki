@@ -1,3 +1,5 @@
+_TOC_
+
 # 0 Course Set up
 ## 0.1 Docker
 **Objective**
