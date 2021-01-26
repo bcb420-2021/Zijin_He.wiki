@@ -1,4 +1,4 @@
-_TOC_
+__TOC__
 
 # 0 Course Set up
 ## 0.1 Docker
