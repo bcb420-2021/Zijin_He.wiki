@@ -235,16 +235,12 @@ WP – 20201210
 * In Advanced options, choose Benjamini-Hochberg FDR in significance threshold.
 * In Advanced options, choose no evidence codes to avoid browser parsing error.
 
+ORA use G:profiler
 Copy text from ca125_all_genes.txt to query box and click run query, click Select Ensembl id with most GO annotations when warning message comes up. Then click rerun query.
-
-![Figure 1: Run ORA in g:profiler for all differential expression gene list ](gProfiler_all.png)
 
 Copy text from ca125_down_genes.txt to query box and click run query, click Select Ensembl id with most GO annotations when warning message comes up. Then click rerun query.
 
-![Figure 2: Run ORA in g:profiler for down regulated gene list ](gProfiler_down.png)
-
 Copy text from ca125_up_genes.txt to query box and click run query, click Select Ensembl id with most GO annotations when warning message comes up. Then click rerun query.
-![Figure 3: Run ORA in g:profiler for up regulated gene list ](gProfiler_up.png)
 Figure citation: [@gprofiler]
 
 By comparing the up regulated gene ORA result and all differential expression gene result, we can discover that most of up regulated gene annotation are related to some cellular metabolic process,especially process related to transcription. They are also clustered the top it of the all differential expression gene ORA result. In down regulated gene ORA result, we can discover that these over-expression genes are included in the process like component organization and localization.
