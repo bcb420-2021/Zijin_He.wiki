@@ -1,12 +1,6 @@
----
-title: "Assignment 2: Differential Gene expression and Preliminary ORA"
-output:
-  html_document:
-    df_print: paged
-    toc: true    
-    toc_depth: 2
-bibliography: A2.bib
----
+
+Assignment 2: Differential Gene expression and Preliminary ORA
+
 
 ## Review from Assignemnt 1
 
