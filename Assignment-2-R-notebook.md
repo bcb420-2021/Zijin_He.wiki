@@ -1,6 +1,4 @@
 
-Assignment 2: Differential Gene expression and Preliminary ORA
-
 
 ## Review from Assignemnt 1
 
