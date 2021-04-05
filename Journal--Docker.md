@@ -135,12 +135,17 @@ Status: Downloaded newer image for risserlin/bcb420-base-image:winter2021
 ## 0.4 R syntax
 
 **Objective**
-*
+* Perform non-thresholded pathway analysis using ranked data
+* 
 
 **Estimate duration**
 
 1h
 
 **Progress**
-
+* 
 **Record**
+
+
+
+
