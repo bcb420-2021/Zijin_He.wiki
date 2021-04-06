@@ -9,7 +9,7 @@
 
 
 
-# Learn to add child documents to A3 notebook
+## Learn to add child documents to A3 notebook
 
 * Use the chunck option child to add child document to the end of another document.
 
@@ -29,3 +29,29 @@ plot(trees)
 Calls: <Anonymous> ... process_file -> split_file -> lapply -> FUN -> parse_block
 ```
 
+## Installing GSAE
+Download GSEA from here:
+[GSEA Download](https://www.gsea-msigdb.org/gsea/downloads.jsp)
+
+![GSEA download](https://github.com/bcb420-2021/Zijin_He/blob/main/Journal/Images/GSEA.png)
+
+## Installing packages
+* The package that I used for A3:
+* Note that RCy3 needs to use BioManager to install:
+
+```
+ if (! requireNamespace("RCy3", quietly = TRUE)) {
+     install.packages("RCy3")
+ }
+```
+
+Error:
+
+```
+Warning in install.packages :
+  package ‘RCy3’ is not available for this version of R
+
+A version of this package for your version of R might be available elsewhere,
+see the ideas at
+https://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages
+```
