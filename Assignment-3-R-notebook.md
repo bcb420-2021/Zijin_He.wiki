@@ -30,7 +30,7 @@ Calls: <Anonymous> ... process_file -> split_file -> lapply -> FUN -> parse_bloc
 ```
 
 ## Installing GSAE
-Download GSEA from here:
+Download GSEA for Windows from here:
 [GSEA Download](https://www.gsea-msigdb.org/gsea/downloads.jsp)
 
 ![GSEA download](https://github.com/bcb420-2021/Zijin_He/blob/main/Journal/Images/GSEA.png)
@@ -55,3 +55,48 @@ A version of this package for your version of R might be available elsewhere,
 see the ideas at
 https://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages
 ```
+
+## Run GSEA in R
+* Stucked, no error messge, waiting time > 1h
+* Uninstall the GSEA application, install GSEA command line from [GSEA Download](https://www.gsea-msigdb.org/gsea/downloads.jsp)
+* Still get stucked in R.
+
+## Run GSEA directly in app
+* Install GSEA app back.
+* Load data to the GSEA.
+ERRROR: ParseException
+
+```
+<Error Details>
+
+---- Full Error Message ----
+There were errors: ERROR(S) #:1
+Parsing trouble
+edu.mit.broad.genome.parsers.Par ...
+
+---- Stack Trace ----
+# of exceptions: 1
+------Bad rnk file format exception - expected 2 fields but got: 1 line>-6.7518774033375<------
+edu.mit.broad.genome.parsers.ParserException: Bad rnk file format exception - expected 2 fields but got: 1 line>-6.7518774033375<
+	at org.gsea_msigdb.gsea/edu.mit.broad.genome.parsers.RankedListParser._parse(RankedListParser.java:77)
+	at org.gsea_msigdb.gsea/edu.mit.broad.genome.parsers.RankedListParser.parse(RankedListParser.java:57)
+	at org.gsea_msigdb.gsea/edu.mit.broad.genome.parsers.ParserFactory.readRankedList(ParserFactory.java:556)
+	at org.gsea_msigdb.gsea/edu.mit.broad.genome.parsers.ParserFactory.read(ParserFactory.java:756)
+	at org.gsea_msigdb.gsea/edu.mit.broad.genome.parsers.ParserFactory.read(ParserFactory.java:725)
+	at org.gsea_msigdb.gsea/edu.mit.broad.genome.parsers.ParserWorker.doInBackground(ParserWorker.java:51)
+	at java.desktop/javax.swing.SwingWorker$1.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.run(Unknown Source)
+	at java.desktop/javax.swing.SwingWorker.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+```
+
+According to the error message, there are rows that only have one field, by checking file which has rank value "-6.7518774033375", this row has a empty string as the GeneName.
+
+Remove the rows that has empty string before write data into rnk file.
+
+```
+#ranked_gene_list <- ranked_gene_list[which(ranked_gene_list$GeneName != ""),]
+```
+
