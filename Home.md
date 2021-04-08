@@ -8,5 +8,5 @@ Major: Bioinformatics and Computational Biology specialist
 E-mail: zijin.he@mail.utoronto.ca
 
 # Journal
-See [Journal page](https://github.com/bcb420-2021/Zijin_He/wiki/Journal) for my journal recod.
+See the list of pages on the right panel of wiki for my journal recod.
 
