@@ -100,3 +100,37 @@ Remove the rows that has empty string before write data into rnk file.
 #ranked_gene_list <- ranked_gene_list[which(ranked_gene_list$GeneName != ""),]
 ```
 
+## Visualize GSEA result in Cytoscape.
+
+### Load data
+
+I use Cytoscape 3.8.2 for Windows for analyzing GSEA. EnrichmentMap, GeneMania and AutoAnnotate apps are installed within the Cytoscape.
+
+1. Open Cytoscape, click App > EnrichmentMap.
+2. Click Scan a folder for Enrichment Map.
+3. Load the file:
+
+Enrichment pos > gsea_report_for_na_pos_1617822744025.tsv
+Enrichment neg > gsea_report_for_na_neg_1617822744025.tsv
+gmt > Human_GOBP_AllPathways_no_GO_iea_March_01_2021_symbol.gmt
+ranks > ranked_gene_list_na_pos_versus_na_neg_1617822744025.tsv
+
+(We can also select the output folder from GSEA to upload the file to cytoscape)
+
+### Add annotation
+
+I use AutoAnnotate app for annotation of the map.
+1. Select > Select all nodes and edges
+2. Apps > AutoAnnotate > New Annotate Set
+3. Click check box for Layout network to prevent overlap.
+4. Other parameters remains default.
+
+## Interpretation
+
+According to the network of GSEA, we find out that they are many over-expressed themes that cannot be explained by the model. The common feature of these novel pathways is that they are very general and could be included in many different biological process like glucose metabolism. Therefore we cannot infer the specific role of the these pathways in the model. 
+We also some pathways related to junctional adhesion, like integrin signalling pathways and cadherin signalling pathways. This supports the idea in the original paper that inducing miR-330-3p could increase the junctional adhesion in ovarian cells. Some publications also show that the ovarian cell lines has explicit preference for integrin-mediated adhesion, which also explains the appearance of integrin signalling pathways in GSEA network. 
+expressions > ca125_ranked_list.rnk
+
+4. Set FDR q-value cutoff to 0.01 so the genes in gene set definition file but not in expression file will be filtered out. [@em_threshold]
+5. Other paramters remains default.
+6. Click Build to build the network.
