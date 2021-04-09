@@ -55,13 +55,27 @@ The reuslt report of running GSEA:
 
 The top gene set returned for the Mesenchymal sub type:
 
-![](https://github.com/bcb420-2021/Zijin_He/blob/main/Journal/Images/paramshm.png)
+![](https://github.com/bcb420-2021/Zijin_He/blob/main/Journal/Images/pos.png)
+
+* Top hit gene set: HALLMARK_EPITHELIAL_MESENCHYMAL
+* Enrichment score: 0.86
+* NES: 2.54
+* FDR q-value: 0.00
+* Genes associated with it: FBN1, COL16A1, SPARC, COL1A2
+
 
 The top gene set returned for the Immunoreactive subtype:
 
 ![](https://github.com/bcb420-2021/Zijin_He/blob/main/Journal/Images/neg.png)
 
+* Top hit gene set: HALLMARK_INTERFERON_ALPHA_RESPONSE
+* Enrichment score: -0.86
+* NES: -2.86
+* FDR q-value: 0.00
+* Genes associated with it: PROCR, C1S, IFITM2, CNP
+
+
 **Reference**
 
 1. Gene Set Enrichment Analysis (GSEA) User Guide https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html
-2. 
+2. Enrichment Map Analysis Pipeline https://baderlab.github.io/Cytoscape_workflows/EnrichmentMapPipeline/Protocol2_createEM.html
