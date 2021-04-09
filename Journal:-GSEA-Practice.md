@@ -55,9 +55,9 @@ The reuslt report of running GSEA:
 
 The top gene set returned for the Mesenchymal sub type:
 
-![](https://github.com/bcb420-2021/Zijin_He/blob/main/Journal/Images/pos.png)
+![](https://github.com/bcb420-2021/Zijin_He/blob/main/Journal/Images/pos_result.png)
 
-* Top hit gene set: HALLMARK_EPITHELIAL_MESENCHYMAL
+* Top hit gene set: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
 * Enrichment score: 0.86
 * NES: 2.54
 * FDR q-value: 0.00
